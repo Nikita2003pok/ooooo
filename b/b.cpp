@@ -1,7 +1,7 @@
 
 #include <iostream>
 #include <vector>
-
+//
 struct product {
 
 	std::string name;
